@@ -1,6 +1,12 @@
 import "./JobCard.css";
 
-function JobCard({ title, company, location, salary }) {
+function JobCard({
+    title,
+    company,
+    location,
+    salary,
+    onApply,
+}) {
     return (
         <div className="job-card">
 
@@ -12,7 +18,10 @@ function JobCard({ title, company, location, salary }) {
 
             <p><b>Salary:</b> {salary}</p>
 
-            <button className="apply-btn">
+            <button
+                className="apply-btn"
+                onClick={() => onApply(title)}
+            >
                 Apply Now
             </button>
 
